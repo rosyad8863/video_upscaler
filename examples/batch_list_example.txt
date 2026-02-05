@@ -1,0 +1,16 @@
+# Example batch list file
+# One video path per line
+# Lines starting with # are comments
+
+# Videos in current directory
+video1.mp4
+video2.mp4
+
+# Videos with full paths
+/home/user/videos/movie1.mkv
+/home/user/videos/movie2.avi
+
+# More videos
+./anime_episode_01.mp4
+./anime_episode_02.mp4
+./anime_episode_03.mp4

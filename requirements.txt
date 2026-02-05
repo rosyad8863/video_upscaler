@@ -1,0 +1,40 @@
+# Video Upscaler Dependencies
+
+# Core
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# Video Processing
+opencv-python>=4.5.0
+ffmpeg-python>=0.2.0
+
+# Progress & UI
+tqdm>=4.62.0
+colorama>=0.4.4
+
+# Web Interface
+gradio>=4.0.0
+
+# ONNX Runtime (CPU inference - works with Python 3.13+)
+onnxruntime>=1.16.0
+
+# ============================================
+# OPTIONAL: GPU/Advanced AI (Python 3.12 or earlier)
+# ============================================
+# Uncomment below if using Python 3.12 or earlier with GPU
+# torch>=2.0.0
+# torchvision>=0.15.0
+# realesrgan>=0.3.0
+# basicsr>=1.4.2
+# facexlib>=0.3.0
+# gfpgan>=1.3.8
+
+# ============================================
+# For CPU-only PyTorch (any Python version):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# ============================================
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.0.0
